@@ -1,5 +1,5 @@
 {
-  "versi": 44,
-  "catatan": "The 3D preview is rebuilt: warnings no longer cover the model, each part has its own STL button, the floor grid follows the model size, and the camera keeps everything in view when you use Explode.",
-  "sha256": "148a8cb07b3467c6399e77a17a69cb83847d0f2dea667cce0f27340aca60085c"
+  "versi": 45,
+  "catatan": "Closing a game or 3D preview is much smoother, and reopening it soon after continues where you left off. The chat buttons no longer overlap the preview when the chat column is narrow.",
+  "sha256": "e2a9b071afcc40c1825b00004ad668823d3bfce97fbc45ce05c98cbc4b535710"
 }

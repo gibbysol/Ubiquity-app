@@ -1,5 +1,5 @@
 {
-  "versi": 43,
-  "catatan": "Fixes sharing between different networks. Settings text can no longer be selected, downloads and Ctrl+F no longer look like a browser, and thinking levels always go from low to high.",
-  "sha256": "b7649e5c4c87fd16741d46604f653c9a71633df335789c709a58b353d5860f3c"
+  "versi": 44,
+  "catatan": "The 3D preview is rebuilt: warnings no longer cover the model, each part has its own STL button, the floor grid follows the model size, and the camera keeps everything in view when you use Explode.",
+  "sha256": "148a8cb07b3467c6399e77a17a69cb83847d0f2dea667cce0f27340aca60085c"
 }

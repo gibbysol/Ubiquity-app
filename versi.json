@@ -1,5 +1,5 @@
 {
-  "versi": 35,
-  "catatan": "Tombol salju di kanan atas, panel tidak berkedip lagi saat ditekan cepat, dan nomor versi ditulis v35.",
-  "sha256": "f0f834c10dd350c63a40f6a3e27a6610953f9bdf1ad112b3e97b747153a35d0d"
+  "versi": 36,
+  "catatan": "Menu hanya menampilkan model dari akun yang tersambung, chat bersama bisa beda jaringan, dan jendela lebih bersih di laptop baru.",
+  "sha256": "18141e487e5de919e4f97969d4ca7804c5b2099fb946b043a4313e07bc0173d1"
 }

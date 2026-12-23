@@ -1,5 +1,5 @@
 {
-  "versi": 33,
-  "catatan": "Export dan import semuanya dalam satu file: chat, project, setting, skill, automation, background, dan lampiran.",
-  "sha256": "b574e0bf4bf41929a55d11704573202ec7117b6b90090ce9545b9d4987ff543e"
+  "versi": 34,
+  "catatan": "Buka-tutup panel, pindah chat, dan Settings jauh lebih mulus. Kotak tombol jendela ikut gelap saat Settings terbuka.",
+  "sha256": "3da693829eb04d7a0c09391670b1b7c6b7025e2875cb9484ae5f20dd0f8825ab"
 }

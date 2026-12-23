@@ -1,5 +1,5 @@
 {
-  "versi": 36,
-  "catatan": "Menu hanya menampilkan model dari akun yang tersambung, chat bersama bisa beda jaringan, dan jendela lebih bersih di laptop baru.",
-  "sha256": "18141e487e5de919e4f97969d4ca7804c5b2099fb946b043a4313e07bc0173d1"
+  "versi": 37,
+  "catatan": "Chat bersama beda jaringan mengecek dan memperbaiki sambungannya sendiri, pemasangan di laptop baru langsung satu tombol, dan update tidak gagal kalau internet putus sebentar.",
+  "sha256": "015640df5776fbcf192b4f61285b813c9f9b5e3008d9186090e2a8d2b17ff37a"
 }

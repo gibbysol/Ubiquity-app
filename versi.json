@@ -1,5 +1,5 @@
 {
-  "versi": 40,
-  "catatan": "Saat mengundang, sekarang pilih dulu: Wi-Fi yang sama atau jaringan lain. Kodenya baru muncul kalau sudah siap dipakai, dan link beda jaringan lebih cepat siap.",
-  "sha256": "bb7fd156c4a869f4ccd5b88062c285b8a130e5987f30b5a09188bf39f7819cd6"
+  "versi": 42,
+  "catatan": "Chats are now saved as files, so there is no 5 MB limit anymore. Shared chats on different networks have a second route. Right-click works like a normal app, and closing a preview is smoother.",
+  "sha256": "a902021c89f536ac3f666399bf5c75f91818e814fa09ded146a3812963425fba"
 }

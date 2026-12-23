@@ -1,5 +1,5 @@
 {
-  "versi": 42,
-  "catatan": "Chats are now saved as files, so there is no 5 MB limit anymore. Shared chats on different networks have a second route. Right-click works like a normal app, and closing a preview is smoother.",
-  "sha256": "a902021c89f536ac3f666399bf5c75f91818e814fa09ded146a3812963425fba"
+  "versi": 43,
+  "catatan": "Fixes sharing between different networks. Settings text can no longer be selected, downloads and Ctrl+F no longer look like a browser, and thinking levels always go from low to high.",
+  "sha256": "b7649e5c4c87fd16741d46604f653c9a71633df335789c709a58b353d5860f3c"
 }

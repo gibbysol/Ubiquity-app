@@ -1,5 +1,5 @@
 {
-  "versi": 39,
-  "catatan": "Ubiquity sekarang punya jendela sendiri, tanpa Edge. Chat dan setelan dipindah otomatis. Ada kotak pilihan branch, dan Settings, browser, serta serial lab tidak tersendat lagi saat pertama dibuka.",
-  "sha256": "034a269ebe7b527f34e247d5dcd8285eb188c666954ffb253936ae86f83be918"
+  "versi": 40,
+  "catatan": "Saat mengundang, sekarang pilih dulu: Wi-Fi yang sama atau jaringan lain. Kodenya baru muncul kalau sudah siap dipakai, dan link beda jaringan lebih cepat siap.",
+  "sha256": "bb7fd156c4a869f4ccd5b88062c285b8a130e5987f30b5a09188bf39f7819cd6"
 }

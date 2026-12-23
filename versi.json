@@ -1,5 +1,5 @@
 {
-  "versi": 34,
-  "catatan": "Buka-tutup panel, pindah chat, dan Settings jauh lebih mulus. Kotak tombol jendela ikut gelap saat Settings terbuka.",
-  "sha256": "3da693829eb04d7a0c09391670b1b7c6b7025e2875cb9484ae5f20dd0f8825ab"
+  "versi": 35,
+  "catatan": "Tombol salju di kanan atas, panel tidak berkedip lagi saat ditekan cepat, dan nomor versi ditulis v35.",
+  "sha256": "f0f834c10dd350c63a40f6a3e27a6610953f9bdf1ad112b3e97b747153a35d0d"
 }

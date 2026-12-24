@@ -1,5 +1,5 @@
 {
-  "versi": 67,
-  "catatan": "- New built-in tools for every AI. Attach a file and just ask: merge, split, compress, or stamp PDFs, convert and crop pictures, cut video and audio, work with CSV and Excel, make QR codes, and more.\n- The finished files appear in the chat, and also under Outputs in the Context panel.\n- The tools run on your computer without internet, use only files in the chat, and always make a new file. Turn them off in Settings > Permissions.\n- Exact calculations and unit conversions for every model.\n- The blue box in the Context panel is gone.\n- The tools are built on ToolBox by Vishal Arora (MIT license).",
-  "sha256": "b4033a185b75f79f0633117dbc5bc42489b67a6eefde69b2302fd056dacdd8e5"
+  "versi": 69,
+  "catatan": "- Agent mode: choose a folder with the + button, and any AI can read, create, and change files in it, run commands, and fix its own errors. It asks before it runs a command or deletes something, and Undo puts the files back.\n- Run button on code blocks, to run the code on your computer.\n- Shared memory: Claude, Gemini, ChatGPT, and Grok know the same things about you and your projects. See and edit it in Settings > Memory.\n- Every file opens in a tab next to the chat: PDF, Word, PowerPoint, Excel, pictures, video, audio, and code.\n- The AI can write PDF and Word documents with real math formulas.",
+  "sha256": "251e138d822a09191e4e685ca290d527cb706f2fb09cdb285417f14687d5590b"
 }

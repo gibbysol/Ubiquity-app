@@ -1,5 +1,5 @@
 {
-  "versi": 57,
-  "catatan": "- Reply to a quote: select text in a chat and press Reply.\n- Boost is faster: models start writing while the plan is still being made, and a slow part gets a second writer.\n- Boost finishes as soon as the app has tested the result. A strong model then double-checks it in the background and fixes what is wrong.\n- Boost learns which services are fastest on your computer and gives them more of the work.\n- Fixed the team box in narrow windows.",
-  "sha256": "4bd6243149707a1949c31af09280563818dd7e004627aac1b3943ebde5ba2ebf"
+  "versi": 58,
+  "catatan": "- Suggest a prompt: in a shared chat, write a prompt for someone else. They review it, edit it, and send it themselves. You do not need an AI account to suggest one.\n- Suggestions list: open each suggested prompt in its own branch and let several work at the same time.\n- Choose which answers go into the main chat: all, some, one, or none. Two or more can be combined into one answer.\n- Safer shared chats: members can no longer pose as each other, and shared files have a size limit.\n- Safer file access: Grok only gets its file reader when you attach something, and ChatGPT no longer opens live web pages while it works with your files.\n- Everyone in a shared chat should update to v58.",
+  "sha256": "b70c004628d57ab33938d2f3cb532c921b77e4b90119ea5bfe10a8c23255760d"
 }

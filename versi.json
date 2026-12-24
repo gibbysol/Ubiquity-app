@@ -1,5 +1,5 @@
 {
-  "versi": 55,
-  "catatan": "- The Update button now shows up when you come back to Ubiquity from another app or after minimizing it.\n- New since v54: Boost mode next to Compare. Several models build one 3D model or website at the same time, then one model checks the result. Settings > Scoreboard shows how fast each combination is.",
-  "sha256": "2a0ed7beed77156a52aeca5a6160e6890b1aff087913abc6106461ae3d70a531"
+  "versi": 57,
+  "catatan": "- Reply to a quote: select text in a chat and press Reply.\n- Boost is faster: models start writing while the plan is still being made, and a slow part gets a second writer.\n- Boost finishes as soon as the app has tested the result. A strong model then double-checks it in the background and fixes what is wrong.\n- Boost learns which services are fastest on your computer and gives them more of the work.\n- Fixed the team box in narrow windows.",
+  "sha256": "4bd6243149707a1949c31af09280563818dd7e004627aac1b3943ebde5ba2ebf"
 }

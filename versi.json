@@ -1,5 +1,5 @@
 {
-  "versi": 45,
-  "catatan": "Closing a game or 3D preview is much smoother, and reopening it soon after continues where you left off. The chat buttons no longer overlap the preview when the chat column is narrow.",
-  "sha256": "e2a9b071afcc40c1825b00004ad668823d3bfce97fbc45ce05c98cbc4b535710"
+ "versi": 53,
+ "catatan": "New since v45:\n- Previews grow while the model is still writing, with a status bar that shows how much is done.\n- Changes to something already made are applied in place, without writing all the code again.\n- 3D sliders update right away, and turning a model is smoother.\n- See each step a model takes, what failed, and why. Gemini and ChatGPT now show their thinking live.\n- Every model follows your skills. When one needs to ask first, you get buttons to choose from.\n- Simple messages are answered right away, without long thinking.\n- Sidebar: filter, group, sort, archive, a pin button, and foldable projects and automations.\n- Optional, off by default: ask about your screen with a shortcut (Settings > Quick Ask), and a daily backup (Settings > Data & Privacy).\n- Times are shown as days, hours, minutes, and seconds.",
+ "sha256": "0ebd1cc4429ee0b1fceb459c2ba0350ad106bb53caeb172fd36a912ead6f6081"
 }
